@@ -2352,6 +2352,9 @@ img.invert {
 /* Affiche carrée (CTF Root-Me x AAE) : cadrage sur le titre et l'avion */
 .participation-img-poster img { object-position: center 80%; }
 
+/* Bannière CTF inter-campus 3 décembre : cadrage sur le titre */
+.participation-img-ctf3dec img { object-position: center bottom; }
+
 /* Participations : indices de défilement */
 /* Quand il y a plus de 3 cartes, un bout de la suivante dépasse à droite */
 #participations .part-track.has-overflow > .project-card {
